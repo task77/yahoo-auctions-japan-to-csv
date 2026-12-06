@@ -91,6 +91,8 @@ python test_offline.py
 
 - Narrow the search with condition, price range, category or ending-soon filters. The full input is on the Actor's [Apify page](https://yahoo-v2-links.plus-9.workers.dev/r/py-starter).
 - Schedule the script daily and merge runs on `marketplace + itemId`.
+- Collect daily without duplicates or surprise costs: see the [daily tracking guide](https://yahoo-auctions-japan-guide.plus-9.workers.dev/).
+- Ready-made input for used cameras: the [camera listings Task](https://yahoo-v2-links.plus-9.workers.dev/r/py-camera) on Apify.
 
 ## License
 
